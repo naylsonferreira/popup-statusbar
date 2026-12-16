@@ -1,0 +1,5 @@
+{
+  "name": "popup-statusbar",
+  "owner": { "name": "naylsonferreira" },
+  "plugins": [{ "name": "popup-statusbar", "source": "./" }]
+}
